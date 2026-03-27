@@ -160,81 +160,6 @@
 				align-items: start;
 			}
 
-			.profile-copy {
-				display: flex;
-				flex-direction: column;
-				gap: 1.5rem;
-			}
-
-			.profile-block {
-				position: relative;
-				padding: 1rem 1.1rem 1.1rem;
-				border: 1px solid rgba(255, 255, 255, 0.12);
-				background: linear-gradient(180deg, rgba(255, 255, 255, 0.03), rgba(255, 255, 255, 0.01));
-			}
-
-			.profile-block::before {
-				content: "";
-				position: absolute;
-				left: 0.7rem;
-				right: 0.7rem;
-				top: 0.55rem;
-				height: 1px;
-				background: linear-gradient(90deg, rgba(255, 255, 255, 0.45), rgba(255, 255, 255, 0));
-				opacity: 0.5;
-				pointer-events: none;
-			}
-
-			.profile-row {
-				display: grid;
-				grid-template-columns: 6.5rem minmax(0, 1fr);
-				gap: 0.5rem 1rem;
-				align-items: start;
-			}
-
-			.profile-row+.profile-row {
-				margin-top: 0.95rem;
-				padding-top: 0.95rem;
-				border-top: 1px solid rgba(255, 255, 255, 0.08);
-			}
-
-			.profile-key {
-				color: #666666;
-				font-size: 0.75rem;
-				letter-spacing: 0.14em;
-				text-transform: uppercase;
-			}
-
-			.profile-value {
-				color: #ededed;
-			}
-
-			.profile-note {
-				max-width: 42rem;
-				padding-left: 1rem;
-				border-left: 1px solid rgba(255, 255, 255, 0.18);
-				font-family: "Noto Sans TC", sans-serif;
-				line-height: 1.9;
-				color: #d4d4d4;
-			}
-
-			.profile-tags {
-				display: flex;
-				flex-wrap: wrap;
-				gap: 0.65rem;
-			}
-
-			.profile-tag {
-				display: inline-flex;
-				align-items: center;
-				padding: 0.32rem 0.65rem;
-				border: 1px solid rgba(255, 255, 255, 0.2);
-				color: rgba(255, 255, 255, 0.72);
-				font-size: 0.78rem;
-				letter-spacing: 0.04em;
-				background: rgba(255, 255, 255, 0.02);
-			}
-
 			.avatar-shell {
 				position: relative;
 				width: min(100%, 18rem);
@@ -253,61 +178,12 @@
 				pointer-events: none;
 			}
 
-			.avatar-shell::after {
-				content: "id://seal.avatar";
-				position: absolute;
-				left: 1rem;
-				bottom: 0.95rem;
-				padding: 0.15rem 0.45rem;
-				background: rgba(0, 0, 0, 0.72);
-				border: 1px solid rgba(255, 255, 255, 0.22);
-				color: rgba(255, 255, 255, 0.78);
-				font-size: 0.68rem;
-				letter-spacing: 0.08em;
-			}
-
 			.avatar-image {
 				display: block;
 				width: 100%;
 				aspect-ratio: 1 / 1;
 				object-fit: cover;
-				filter: grayscale(1) contrast(1.08);
-			}
-
-			.avatar-grid {
-				position: absolute;
-				inset: 0.75rem;
-				background-image:
-					linear-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px),
-					linear-gradient(90deg, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
-				background-size: 18px 18px;
-				mix-blend-mode: screen;
-				opacity: 0.28;
-				pointer-events: none;
-			}
-
-			.avatar-orbit {
-				position: absolute;
-				top: 0.8rem;
-				right: 0.8rem;
-				width: 0.65rem;
-				height: 0.65rem;
-				background: #fff;
-				box-shadow: 0 0 14px rgba(255, 255, 255, 0.35);
-				animation: pulse-dot 2.6s ease-in-out infinite;
-			}
-
-			@keyframes pulse-dot {
-				0%,
-				100% {
-					opacity: 0.35;
-					transform: scale(0.8);
-				}
-
-				50% {
-					opacity: 1;
-					transform: scale(1);
-				}
+				filter: grayscale(1) contrast(1.05);
 			}
 
 			@media (min-width: 960px) {
